@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-20T11:22:17 IST" name="Surefire suite" finished-at="2026-12-20T11:22:26 IST" duration-ms="8282">
+    <groups>
+    </groups>
+    <test started-at="2026-12-20T11:22:17 IST" name="Surefire test" finished-at="2026-12-20T11:22:26 IST" duration-ms="8282">
+      <class name="com.SwagLabs.Test.LoginTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.SwagLabs.Test.LoginTest@176b3f44]" started-at="2026-12-20T11:22:22 IST" name="setup" finished-at="2026-12-20T11:22:23 IST" duration-ms="1228" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="loginWithUser(java.lang.String,java.lang.String)[pri:0, instance:com.SwagLabs.Test.LoginTest@176b3f44]" started-at="2026-12-20T11:22:24 IST" name="loginWithUser" data-provider="loginData" finished-at="2026-12-20T11:22:25 IST" duration-ms="862" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[standard_user]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[secret_sauce]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginWithUser -->
+        <test-method signature="loginWithUser(java.lang.String,java.lang.String)[pri:0, instance:com.SwagLabs.Test.LoginTest@176b3f44]" started-at="2026-12-20T11:22:25 IST" name="loginWithUser" data-provider="loginData" finished-at="2026-12-20T11:22:25 IST" duration-ms="840" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[problem_user]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[secret_sauce]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginWithUser -->
+        <test-method signature="titlechk()[pri:0, instance:com.SwagLabs.Test.LoginTest@176b3f44]" started-at="2026-12-20T11:22:25 IST" name="titlechk" finished-at="2026-12-20T11:22:25 IST" duration-ms="6" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- titlechk -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.SwagLabs.Test.LoginTest@176b3f44]" started-at="2026-12-20T11:22:25 IST" name="teardown" finished-at="2026-12-20T11:22:26 IST" duration-ms="205" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- com.SwagLabs.Test.LoginTest -->
+      <class name="com.SwagLabs.Test.E2E_CheckoutTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.SwagLabs.Test.E2E_CheckoutTest@18a136ac]" started-at="2026-12-20T11:22:17 IST" name="setup" finished-at="2026-12-20T11:22:19 IST" duration-ms="1789" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="ensureUserIsLoggedI()[pri:0, instance:com.SwagLabs.Test.E2E_CheckoutTest@18a136ac]" started-at="2026-12-20T11:22:19 IST" name="ensureUserIsLoggedI" finished-at="2026-12-20T11:22:20 IST" duration-ms="315" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ensureUserIsLoggedI -->
+        <test-method signature="e2eCheckoutFlowTest()[pri:0, instance:com.SwagLabs.Test.E2E_CheckoutTest@18a136ac]" started-at="2026-12-20T11:22:20 IST" name="e2eCheckoutFlowTest" finished-at="2026-12-20T11:22:21 IST" duration-ms="1328" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- e2eCheckoutFlowTest -->
+        <test-method is-config="true" signature="cleanup()[pri:0, instance:com.SwagLabs.Test.E2E_CheckoutTest@18a136ac]" started-at="2026-12-20T11:22:21 IST" name="cleanup" finished-at="2026-12-20T11:22:22 IST" duration-ms="667" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cleanup -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.SwagLabs.Test.E2E_CheckoutTest@18a136ac]" started-at="2026-12-20T11:22:22 IST" name="teardown" finished-at="2026-12-20T11:22:22 IST" duration-ms="156" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- com.SwagLabs.Test.E2E_CheckoutTest -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>
