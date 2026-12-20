@@ -514,3 +514,290 @@
 2026-12-20 11:22:25 INFO  LoginPage - Clicking login button
 2026-12-20 11:22:25 INFO  LogOut - Clicking Burger Buttons.
 2026-12-20 11:22:25 INFO  LogOut - Clicking Logout options.
+2026-12-20 11:54:43 INFO  E2E_CheckoutTest - Initializing test setup
+2026-12-20 11:54:43 INFO  E2E_CheckoutTest - Loading config properties
+2026-12-20 11:54:43 INFO  E2E_CheckoutTest - Launching browser
+2026-12-20 11:54:46 INFO  E2E_CheckoutTest - Navigated to URL: https://www.saucedemo.com/
+2026-12-20 11:54:46 INFO  LoginPage - Entering username
+2026-12-20 11:54:46 INFO  LoginPage - Entering password
+2026-12-20 11:54:46 INFO  LoginPage - Clicking login button
+2026-12-20 11:54:46 INFO  AddToCart - Clicking on Tshirt
+2026-12-20 11:54:46 INFO  AddToCart - Clicking on jacket
+2026-12-20 11:54:46 INFO  CheckOut - Clicking on cart Button.
+2026-12-20 11:54:47 INFO  CheckOut - Clicking on checkout button.
+2026-12-20 11:54:47 INFO  CheckOut - Entering first name.
+2026-12-20 11:54:47 INFO  CheckOut - Entering last name.
+2026-12-20 11:54:47 INFO  CheckOut - Entering Postal code.
+2026-12-20 11:54:47 INFO  CheckOut - clicking continue Button.
+2026-12-20 11:54:47 INFO  CheckOut - Clicking Finish Button to confirm order.
+2026-12-20 11:54:47 INFO  LogOut - Clicking Burger Buttons.
+2026-12-20 11:54:48 INFO  LogOut - Clicking Logout options.
+2026-12-20 11:54:48 INFO  LoginTest - Initializing test setup
+2026-12-20 11:54:48 INFO  LoginTest - Loading config properties
+2026-12-20 11:54:48 INFO  LoginTest - Launching browser
+2026-12-20 11:54:54 INFO  LoginTest - Navigated to URL: https://www.saucedemo.com/
+2026-12-20 11:54:55 INFO  LoginPage - Entering username
+2026-12-20 11:54:55 INFO  LoginPage - Entering password
+2026-12-20 11:54:55 INFO  LoginPage - Clicking login button
+2026-12-20 11:54:55 INFO  LogOut - Clicking Burger Buttons.
+2026-12-20 11:54:55 INFO  LogOut - Clicking Logout options.
+2026-12-20 11:54:56 INFO  LoginPage - Entering username
+2026-12-20 11:54:56 INFO  LoginPage - Entering password
+2026-12-20 11:54:56 INFO  LoginPage - Clicking login button
+2026-12-20 11:54:56 INFO  LogOut - Clicking Burger Buttons.
+2026-12-20 11:54:56 INFO  LogOut - Clicking Logout options.
+2026-12-20 12:03:16 INFO  LoginTest - Initializing test setup
+2026-12-20 12:03:16 INFO  LoginTest - Loading config properties
+2026-12-20 12:03:16 INFO  LoginTest - Launching browser
+2026-12-20 12:03:19 INFO  LoginTest - Navigated to URL: https://www.saucedemo.com/
+2026-12-20 12:03:20 INFO  LoginPage - Entering username
+2026-12-20 12:03:20 INFO  LoginPage - Entering password
+2026-12-20 12:03:20 INFO  LoginPage - Clicking login button
+2026-12-20 12:03:20 INFO  LogOut - Clicking Burger Buttons.
+2026-12-20 12:03:20 INFO  LogOut - Clicking Logout options.
+2026-12-20 12:03:20 INFO  LoginPage - Entering username
+2026-12-20 12:03:20 INFO  LoginPage - Entering password
+2026-12-20 12:03:21 INFO  LoginPage - Clicking login button
+2026-12-20 12:03:21 INFO  LogOut - Clicking Burger Buttons.
+2026-12-20 12:03:21 INFO  LogOut - Clicking Logout options.
+2026-12-20 12:03:21 INFO  E2E_CheckoutTest - Initializing test setup
+2026-12-20 12:03:21 INFO  E2E_CheckoutTest - Loading config properties
+2026-12-20 12:03:21 INFO  E2E_CheckoutTest - Launching browser
+2026-12-20 12:03:23 INFO  E2E_CheckoutTest - Navigated to URL: https://www.saucedemo.com/
+2026-12-20 12:03:23 INFO  LoginPage - Entering username
+2026-12-20 12:03:23 INFO  LoginPage - Entering password
+2026-12-20 12:03:23 INFO  LoginPage - Clicking login button
+2026-12-20 12:03:24 INFO  AddToCart - Clicking on Tshirt
+2026-12-20 12:03:24 INFO  AddToCart - Clicking on jacket
+2026-12-20 12:03:24 INFO  CheckOut - Clicking on cart Button.
+2026-12-20 12:03:24 INFO  CheckOut - Clicking on checkout button.
+2026-12-20 12:03:24 INFO  CheckOut - Entering first name.
+2026-12-20 12:03:24 INFO  CheckOut - Entering last name.
+2026-12-20 12:03:24 INFO  CheckOut - Entering Postal code.
+2026-12-20 12:03:24 INFO  CheckOut - clicking continue Button.
+2026-12-20 12:03:25 INFO  CheckOut - Clicking Finish Button to confirm order.
+2026-12-20 12:03:25 INFO  LogOut - Clicking Burger Buttons.
+2026-12-20 12:03:25 INFO  LogOut - Clicking Logout options.
+2026-12-20 12:03:49 INFO  LoginTest - Initializing test setup
+2026-12-20 12:03:49 INFO  LoginTest - Loading config properties
+2026-12-20 12:03:49 INFO  LoginTest - Launching browser
+2026-12-20 12:03:56 INFO  LoginTest - Navigated to URL: https://www.saucedemo.com/
+2026-12-20 12:03:56 INFO  LoginPage - Entering username
+2026-12-20 12:03:57 INFO  LoginPage - Entering password
+2026-12-20 12:03:57 INFO  LoginPage - Clicking login button
+2026-12-20 12:03:57 INFO  LogOut - Clicking Burger Buttons.
+2026-12-20 12:03:57 INFO  LogOut - Clicking Logout options.
+2026-12-20 12:03:57 INFO  LoginPage - Entering username
+2026-12-20 12:03:57 INFO  LoginPage - Entering password
+2026-12-20 12:03:58 INFO  LoginPage - Clicking login button
+2026-12-20 12:03:58 INFO  LogOut - Clicking Burger Buttons.
+2026-12-20 12:03:58 INFO  LogOut - Clicking Logout options.
+2026-12-20 12:03:58 INFO  E2E_CheckoutTest - Initializing test setup
+2026-12-20 12:03:58 INFO  E2E_CheckoutTest - Loading config properties
+2026-12-20 12:03:58 INFO  E2E_CheckoutTest - Launching browser
+2026-12-20 12:04:04 INFO  E2E_CheckoutTest - Navigated to URL: https://www.saucedemo.com/
+2026-12-20 12:04:04 INFO  LoginPage - Entering username
+2026-12-20 12:04:04 INFO  LoginPage - Entering password
+2026-12-20 12:04:04 INFO  LoginPage - Clicking login button
+2026-12-20 12:04:04 INFO  AddToCart - Clicking on Tshirt
+2026-12-20 12:04:04 INFO  AddToCart - Clicking on jacket
+2026-12-20 12:04:04 INFO  CheckOut - Clicking on cart Button.
+2026-12-20 12:04:05 INFO  CheckOut - Clicking on checkout button.
+2026-12-20 12:04:05 INFO  CheckOut - Entering first name.
+2026-12-20 12:04:05 INFO  CheckOut - Entering last name.
+2026-12-20 12:04:05 INFO  CheckOut - Entering Postal code.
+2026-12-20 12:04:05 INFO  CheckOut - clicking continue Button.
+2026-12-20 12:04:05 INFO  CheckOut - Clicking Finish Button to confirm order.
+2026-12-20 12:04:05 INFO  LogOut - Clicking Burger Buttons.
+2026-12-20 12:04:06 INFO  LogOut - Clicking Logout options.
+2026-12-20 12:07:41 INFO  E2E_CheckoutTest - Initializing test setup
+2026-12-20 12:07:41 INFO  E2E_CheckoutTest - Loading config properties
+2026-12-20 12:07:41 INFO  E2E_CheckoutTest - Launching browser
+2026-12-20 12:07:44 INFO  E2E_CheckoutTest - Navigated to URL: https://www.saucedemo.com/
+2026-12-20 12:07:44 INFO  LoginPage - Entering username
+2026-12-20 12:07:44 INFO  LoginPage - Entering password
+2026-12-20 12:07:44 INFO  LoginPage - Clicking login button
+2026-12-20 12:07:44 INFO  AddToCart - Clicking on Tshirt
+2026-12-20 12:07:44 INFO  AddToCart - Clicking on jacket
+2026-12-20 12:07:44 INFO  CheckOut - Clicking on cart Button.
+2026-12-20 12:07:45 INFO  CheckOut - Clicking on checkout button.
+2026-12-20 12:07:45 INFO  CheckOut - Entering first name.
+2026-12-20 12:07:45 INFO  CheckOut - Entering last name.
+2026-12-20 12:07:45 INFO  CheckOut - Entering Postal code.
+2026-12-20 12:07:45 INFO  CheckOut - clicking continue Button.
+2026-12-20 12:07:45 INFO  CheckOut - Clicking Finish Button to confirm order.
+2026-12-20 12:07:45 INFO  LogOut - Clicking Burger Buttons.
+2026-12-20 12:07:46 INFO  LogOut - Clicking Logout options.
+2026-12-20 12:07:46 INFO  LoginTest - Initializing test setup
+2026-12-20 12:07:46 INFO  LoginTest - Loading config properties
+2026-12-20 12:07:46 INFO  LoginTest - Launching browser
+2026-12-20 12:07:52 INFO  LoginTest - Navigated to URL: https://www.saucedemo.com/
+2026-12-20 12:07:53 INFO  LoginPage - Entering username
+2026-12-20 12:07:53 INFO  LoginPage - Entering password
+2026-12-20 12:07:53 INFO  LoginPage - Clicking login button
+2026-12-20 12:07:53 INFO  LogOut - Clicking Burger Buttons.
+2026-12-20 12:07:54 INFO  LogOut - Clicking Logout options.
+2026-12-20 12:07:54 INFO  LoginPage - Entering username
+2026-12-20 12:07:54 INFO  LoginPage - Entering password
+2026-12-20 12:07:54 INFO  LoginPage - Clicking login button
+2026-12-20 12:07:54 INFO  LogOut - Clicking Burger Buttons.
+2026-12-20 12:07:55 INFO  LogOut - Clicking Logout options.
+2026-12-20 12:08:51 INFO  E2E_CheckoutTest - Initializing test setup
+2026-12-20 12:08:51 INFO  E2E_CheckoutTest - Loading config properties
+2026-12-20 12:08:51 INFO  E2E_CheckoutTest - Launching browser
+2026-12-20 12:08:54 INFO  E2E_CheckoutTest - Navigated to URL: https://www.saucedemo.com/
+2026-12-20 12:08:55 INFO  LoginPage - Entering username
+2026-12-20 12:08:55 INFO  LoginPage - Entering password
+2026-12-20 12:08:55 INFO  LoginPage - Clicking login button
+2026-12-20 12:08:55 INFO  AddToCart - Clicking on Tshirt
+2026-12-20 12:08:55 INFO  AddToCart - Clicking on jacket
+2026-12-20 12:08:55 INFO  CheckOut - Clicking on cart Button.
+2026-12-20 12:08:56 INFO  CheckOut - Clicking on checkout button.
+2026-12-20 12:08:56 INFO  CheckOut - Entering first name.
+2026-12-20 12:08:56 INFO  CheckOut - Entering last name.
+2026-12-20 12:08:56 INFO  CheckOut - Entering Postal code.
+2026-12-20 12:08:56 INFO  CheckOut - clicking continue Button.
+2026-12-20 12:08:56 INFO  CheckOut - Clicking Finish Button to confirm order.
+2026-12-20 12:08:56 INFO  LogOut - Clicking Burger Buttons.
+2026-12-20 12:08:56 INFO  LogOut - Clicking Logout options.
+2026-12-20 12:08:57 INFO  LoginTest - Initializing test setup
+2026-12-20 12:08:57 INFO  LoginTest - Loading config properties
+2026-12-20 12:08:57 INFO  LoginTest - Launching browser
+2026-12-20 12:09:00 INFO  LoginTest - Navigated to URL: https://www.saucedemo.com/
+2026-12-20 12:09:01 INFO  LoginPage - Entering username
+2026-12-20 12:09:01 INFO  LoginPage - Entering password
+2026-12-20 12:09:01 INFO  LoginPage - Clicking login button
+2026-12-20 12:09:01 INFO  LogOut - Clicking Burger Buttons.
+2026-12-20 12:09:02 INFO  LogOut - Clicking Logout options.
+2026-12-20 12:09:02 INFO  LoginPage - Entering username
+2026-12-20 12:09:02 INFO  LoginPage - Entering password
+2026-12-20 12:09:02 INFO  LoginPage - Clicking login button
+2026-12-20 12:09:02 INFO  LogOut - Clicking Burger Buttons.
+2026-12-20 12:09:03 INFO  LogOut - Clicking Logout options.
+2026-12-20 12:15:05 INFO  LoginTest - Initializing test setup
+2026-12-20 12:15:05 INFO  LoginTest - Loading config properties
+2026-12-20 12:15:05 INFO  LoginTest - Launching browser
+2026-12-20 12:15:09 INFO  LoginTest - Navigated to URL: https://www.saucedemo.com/
+2026-12-20 12:15:10 INFO  LoginPage - Entering username
+2026-12-20 12:15:10 INFO  LoginPage - Entering password
+2026-12-20 12:15:10 INFO  LoginPage - Clicking login button
+2026-12-20 12:15:10 INFO  LogOut - Clicking Burger Buttons.
+2026-12-20 12:15:10 INFO  LogOut - Clicking Logout options.
+2026-12-20 12:15:10 INFO  LoginPage - Entering username
+2026-12-20 12:15:10 INFO  LoginPage - Entering password
+2026-12-20 12:15:11 INFO  LoginPage - Clicking login button
+2026-12-20 12:15:11 INFO  LogOut - Clicking Burger Buttons.
+2026-12-20 12:15:11 INFO  E2E_CheckoutTest - Initializing test setup
+2026-12-20 12:15:11 INFO  E2E_CheckoutTest - Loading config properties
+2026-12-20 12:15:11 INFO  E2E_CheckoutTest - Launching browser
+2026-12-20 12:15:12 INFO  E2E_CheckoutTest - Navigated to URL: https://www.saucedemo.com/
+2026-12-20 12:15:12 INFO  LoginPage - Entering username
+2026-12-20 12:15:12 INFO  LoginPage - Entering password
+2026-12-20 12:15:12 INFO  LoginPage - Clicking login button
+2026-12-20 12:15:13 INFO  AddToCart - Clicking on Tshirt
+2026-12-20 12:15:13 INFO  AddToCart - Clicking on jacket
+2026-12-20 12:15:13 INFO  CheckOut - Clicking on cart Button.
+2026-12-20 12:15:13 INFO  CheckOut - Clicking on checkout button.
+2026-12-20 12:15:13 INFO  CheckOut - Entering first name.
+2026-12-20 12:15:13 INFO  CheckOut - Entering last name.
+2026-12-20 12:15:13 INFO  CheckOut - Entering Postal code.
+2026-12-20 12:15:13 INFO  CheckOut - clicking continue Button.
+2026-12-20 12:15:13 INFO  CheckOut - Clicking Finish Button to confirm order.
+2026-12-20 12:15:14 INFO  LogOut - Clicking Burger Buttons.
+2026-12-20 12:15:14 INFO  LogOut - Clicking Logout options.
+2026-12-20 12:16:07 INFO  LoginTest - Initializing test setup
+2026-12-20 12:16:07 INFO  LoginTest - Loading config properties
+2026-12-20 12:16:07 INFO  LoginTest - Launching browser
+2026-12-20 12:16:13 INFO  LoginTest - Navigated to URL: https://www.saucedemo.com/
+2026-12-20 12:16:14 INFO  LoginPage - Entering username
+2026-12-20 12:16:14 INFO  LoginPage - Entering password
+2026-12-20 12:16:14 INFO  LoginPage - Clicking login button
+2026-12-20 12:16:14 INFO  LogOut - Clicking Burger Buttons.
+2026-12-20 12:16:15 INFO  LogOut - Clicking Logout options.
+2026-12-20 12:16:15 INFO  LoginPage - Entering username
+2026-12-20 12:16:15 INFO  LoginPage - Entering password
+2026-12-20 12:16:15 INFO  LoginPage - Clicking login button
+2026-12-20 12:16:15 INFO  LogOut - Clicking Burger Buttons.
+2026-12-20 12:16:16 INFO  LogOut - Clicking Logout options.
+2026-12-20 12:16:16 INFO  E2E_CheckoutTest - Initializing test setup
+2026-12-20 12:16:16 INFO  E2E_CheckoutTest - Loading config properties
+2026-12-20 12:16:16 INFO  E2E_CheckoutTest - Launching browser
+2026-12-20 12:16:21 INFO  E2E_CheckoutTest - Navigated to URL: https://www.saucedemo.com/
+2026-12-20 12:16:21 INFO  LoginPage - Entering username
+2026-12-20 12:16:22 INFO  LoginPage - Entering password
+2026-12-20 12:16:22 INFO  LoginPage - Clicking login button
+2026-12-20 12:16:22 INFO  AddToCart - Clicking on Tshirt
+2026-12-20 12:16:22 INFO  AddToCart - Clicking on jacket
+2026-12-20 12:16:22 INFO  CheckOut - Clicking on cart Button.
+2026-12-20 12:16:22 INFO  CheckOut - Clicking on checkout button.
+2026-12-20 12:16:22 INFO  CheckOut - Entering first name.
+2026-12-20 12:16:22 INFO  CheckOut - Entering last name.
+2026-12-20 12:16:23 INFO  CheckOut - Entering Postal code.
+2026-12-20 12:16:23 INFO  CheckOut - clicking continue Button.
+2026-12-20 12:16:23 INFO  CheckOut - Clicking Finish Button to confirm order.
+2026-12-20 12:16:23 INFO  LogOut - Clicking Burger Buttons.
+2026-12-20 12:16:23 INFO  LogOut - Clicking Logout options.
+2026-12-20 12:27:34 INFO  LoginTest - Initializing test setup
+2026-12-20 12:27:34 INFO  LoginTest - Loading config properties
+2026-12-20 12:27:34 INFO  LoginTest - Launching browser
+2026-12-20 12:27:40 INFO  LoginTest - Navigated to URL: https://www.saucedemo.com/
+2026-12-20 12:27:41 INFO  LoginPage - Entering username
+2026-12-20 12:27:41 INFO  LoginPage - Entering password
+2026-12-20 12:27:41 INFO  LoginPage - Clicking login button
+2026-12-20 12:27:41 INFO  LogOut - Clicking Burger Buttons.
+2026-12-20 12:27:41 INFO  LogOut - Clicking Logout options.
+2026-12-20 12:27:42 INFO  LoginPage - Entering username
+2026-12-20 12:27:42 INFO  LoginPage - Entering password
+2026-12-20 12:27:42 INFO  LoginPage - Clicking login button
+2026-12-20 12:27:42 INFO  LogOut - Clicking Burger Buttons.
+2026-12-20 12:27:42 INFO  LogOut - Clicking Logout options.
+2026-12-20 12:27:43 INFO  E2E_CheckoutTest - Initializing test setup
+2026-12-20 12:27:43 INFO  E2E_CheckoutTest - Loading config properties
+2026-12-20 12:27:43 INFO  E2E_CheckoutTest - Launching browser
+2026-12-20 12:27:45 INFO  E2E_CheckoutTest - Navigated to URL: https://www.saucedemo.com/
+2026-12-20 12:27:45 INFO  LoginPage - Entering username
+2026-12-20 12:27:46 INFO  LoginPage - Entering password
+2026-12-20 12:27:46 INFO  LoginPage - Clicking login button
+2026-12-20 12:27:46 INFO  AddToCart - Clicking on Tshirt
+2026-12-20 12:27:46 INFO  AddToCart - Clicking on jacket
+2026-12-20 12:27:46 INFO  CheckOut - Clicking on cart Button.
+2026-12-20 12:27:46 INFO  CheckOut - Clicking on checkout button.
+2026-12-20 12:27:46 INFO  CheckOut - Entering first name.
+2026-12-20 12:27:47 INFO  CheckOut - Entering last name.
+2026-12-20 12:27:47 INFO  CheckOut - Entering Postal code.
+2026-12-20 12:27:47 INFO  CheckOut - clicking continue Button.
+2026-12-20 12:27:47 INFO  CheckOut - Clicking Finish Button to confirm order.
+2026-12-20 12:27:47 INFO  LogOut - Clicking Burger Buttons.
+2026-12-20 12:27:47 INFO  LogOut - Clicking Logout options.
+2026-12-20 12:34:11 INFO  LoginTest - Initializing test setup
+2026-12-20 12:34:11 INFO  LoginTest - Loading config properties
+2026-12-20 12:34:11 INFO  LoginTest - Launching browser
+2026-12-20 12:34:15 INFO  LoginTest - Navigated to URL: https://www.saucedemo.com/
+2026-12-20 12:34:16 INFO  LoginPage - Entering username
+2026-12-20 12:34:16 INFO  LoginPage - Entering password
+2026-12-20 12:34:16 INFO  LoginPage - Clicking login button
+2026-12-20 12:34:16 INFO  LogOut - Clicking Burger Buttons.
+2026-12-20 12:34:17 INFO  LogOut - Clicking Logout options.
+2026-12-20 12:34:17 INFO  LoginPage - Entering username
+2026-12-20 12:34:17 INFO  LoginPage - Entering password
+2026-12-20 12:34:17 INFO  LoginPage - Clicking login button
+2026-12-20 12:34:17 INFO  LogOut - Clicking Burger Buttons.
+2026-12-20 12:34:17 INFO  LogOut - Clicking Logout options.
+2026-12-20 12:34:18 INFO  E2E_CheckoutTest - Initializing test setup
+2026-12-20 12:34:18 INFO  E2E_CheckoutTest - Loading config properties
+2026-12-20 12:34:18 INFO  E2E_CheckoutTest - Launching browser
+2026-12-20 12:34:24 INFO  E2E_CheckoutTest - Navigated to URL: https://www.saucedemo.com/
+2026-12-20 12:34:24 INFO  LoginPage - Entering username
+2026-12-20 12:34:24 INFO  LoginPage - Entering password
+2026-12-20 12:34:24 INFO  LoginPage - Clicking login button
+2026-12-20 12:34:24 INFO  AddToCart - Clicking on Tshirt
+2026-12-20 12:34:24 INFO  AddToCart - Clicking on jacket
+2026-12-20 12:34:24 INFO  CheckOut - Clicking on cart Button.
+2026-12-20 12:34:25 INFO  CheckOut - Clicking on checkout button.
+2026-12-20 12:34:25 INFO  CheckOut - Entering first name.
+2026-12-20 12:34:25 INFO  CheckOut - Entering last name.
+2026-12-20 12:34:25 INFO  CheckOut - Entering Postal code.
+2026-12-20 12:34:25 INFO  CheckOut - clicking continue Button.
+2026-12-20 12:34:25 INFO  CheckOut - Clicking Finish Button to confirm order.
+2026-12-20 12:34:25 INFO  LogOut - Clicking Burger Buttons.
+2026-12-20 12:34:26 INFO  LogOut - Clicking Logout options.

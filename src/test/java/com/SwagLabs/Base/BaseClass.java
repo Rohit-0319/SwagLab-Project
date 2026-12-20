@@ -20,13 +20,17 @@ import org.openqa.selenium.edge.EdgeDriver;
 import org.openqa.selenium.support.ui.WebDriverWait;
 import org.testng.annotations.AfterClass;
 import org.testng.annotations.BeforeClass;
+import org.testng.annotations.Listeners;
 
+import com.SwagLabs.Listeners.MyTestListener;
 import com.SwagLabs.Pages.AddToCart;
 import com.SwagLabs.Pages.CheckOut;
 import com.SwagLabs.Pages.LogOut;
 import com.SwagLabs.Pages.LoginPage;
 import com.SwagLabs.utility.LoggerUtil;
 
+
+@Listeners(MyTestListener.class)
 public class BaseClass {
 
 	protected WebDriver driver;
